@@ -133,7 +133,7 @@
          &kp Q  &kp W                      &kp F                  &kp P                    &kp B        &kp J    &kp L                     &kp U                        &kp Y                       &kp SV_A_RING
          &kp A  &mt_custom LEFT_CONTROL R  &mt_custom LEFT_ALT S  &mt_custom LEFT_SHIFT T  &kp G        &kp M    &mt_custom RIGHT_SHIFT N  &mt_custom LEFT_ALT E        &mt_custom RIGHT_CONTROL I  &mt_custom RIGHT_GUI O
 &kp ESC  &kp Z  &kp X                      &kp C                  &kp D                    &kp V        &kp K    &kp H                     &td_comma                    &td_dot                     &kp SV_O_UMLAUT         &kp SV_A_UMLAUT
-                                           &kp LEFT_WIN           &lt 1 SPACE              &lt 3 TAB    &kp RET  &lt 2 BACKSPACE           &mt_custom RIGHT_ALT DELETE
+                                           &lt (5) LG(SPACE)      &lt 1 SPACE              &lt 3 TAB    &kp RET  &lt 2 BACKSPACE           &mt_custom RIGHT_ALT DELETE
             >;
         };
 
@@ -227,7 +227,16 @@
             >;
         };
 
-        layer_5 {
+        niri_navigation_layer {
+            bindings = <
+               &kp LG(SV_Q)  &kp LG(HOME)  &kp LG(UP)        &kp LG(END)     &kp LG(SV_F)    &trans  &trans  &trans  &trans  &trans
+               &trans        &kp LG(LEFT)  &kp LG(DOWN)      &kp LG(RIGHT)   &kp LG(SV_R)    &trans  &trans  &trans  &trans  &trans
+&kp LG(SPACE)  &trans        &trans        &kp LG(SV_COMMA)  &kp LG(SV_DOT)  &kp LG(SV_V)    &trans  &trans  &trans  &trans  &trans  &trans
+                                           &trans            &trans          &trans          &trans  &trans  &trans
+            >;
+        };
+
+        layer_6 {
             bindings = <
         &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
         &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
